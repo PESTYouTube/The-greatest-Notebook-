@@ -1,0 +1,6 @@
+module untitled2
+typeinfo appuntitled2.qmltypes
+prefer :/qt/qml/untitled2/
+Main 254.0 Main.qml
+depends QtQuick
+

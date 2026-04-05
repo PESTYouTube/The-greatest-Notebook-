@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  ".qt/rcc/qrc_appuntitled2_raw_qml_0.cpp"
+  ".qt/rcc/qrc_qmake_untitled2.cpp"
+  ".rcc/qmlcache/appuntitled2_Main_qml.cpp"
+  ".rcc/qmlcache/appuntitled2_Main_qml.cpp.aotstats"
+  ".rcc/qmlcache/appuntitled2_qmlcache_loader.cpp"
+  "CMakeFiles/appuntitled2.dir/appuntitled2_autogen/mocs_compilation.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/appuntitled2_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/appuntitled2.dir/appuntitled2_qmltyperegistrations.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/appuntitled2_qmltyperegistrations.cpp.obj.d"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.qt/rcc/qrc_appuntitled2_raw_qml_0.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.qt/rcc/qrc_appuntitled2_raw_qml_0.cpp.obj.d"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.qt/rcc/qrc_qmake_untitled2.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.qt/rcc/qrc_qmake_untitled2.cpp.obj.d"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.rcc/qmlcache/appuntitled2_Main_qml.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.rcc/qmlcache/appuntitled2_Main_qml.cpp.obj.d"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.rcc/qmlcache/appuntitled2_qmlcache_loader.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/.rcc/qmlcache/appuntitled2_qmlcache_loader.cpp.obj.d"
+  "CMakeFiles/appuntitled2.dir/main.cpp.obj"
+  "CMakeFiles/appuntitled2.dir/main.cpp.obj.d"
+  "CMakeFiles/appuntitled2_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/appuntitled2_autogen.dir/ParseCache.txt"
+  "appuntitled2_autogen"
+  "appuntitled2.exe"
+  "appuntitled2.exe.manifest"
+  "appuntitled2.pdb"
+  "appuntitled2_autogen/mocs_compilation.cpp"
+  "appuntitled2_autogen/timestamp"
+  "appuntitled2_qmltyperegistrations.cpp"
+  "libappuntitled2.dll.a"
+  "meta_types/appuntitled2_json_file_list.txt"
+  "meta_types/appuntitled2_json_file_list.txt.timestamp"
+  "meta_types/qt6appuntitled2_metatypes.json"
+  "meta_types/qt6appuntitled2_metatypes.json.gen"
+  "untitled2/appuntitled2.qmltypes"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/appuntitled2.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

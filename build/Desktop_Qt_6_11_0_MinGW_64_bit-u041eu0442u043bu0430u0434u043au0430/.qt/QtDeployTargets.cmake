@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_appuntitled2_FILE D:/QTT/untitled2/build/Desktop_Qt_6_11_0_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/appuntitled2.exe)
+set(__QT_DEPLOY_TARGET_appuntitled2_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_appuntitled2_RUNTIME_DLLS D:/QTT/6.11.0/mingw_64/bin/Qt6Quick.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6OpenGL.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6Gui.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6QmlMeta.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6QmlModels.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6QmlWorkerScript.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6Qml.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6Network.dll;D:/QTT/6.11.0/mingw_64/bin/Qt6Core.dll)
